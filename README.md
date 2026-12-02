@@ -1,4 +1,4 @@
-# wifi-watch
+# wifi_watch
 
 A read-only Wi-Fi observer for Windows. It watches one network name (SSID) and
 tells you when a **second access point with the same name** shows up, or when
