@@ -1,0 +1,21 @@
+{
+  "ssid": "ONYX-LAB",
+  "frames": [
+    {"note": "Наша сеть: один известный нам лабораторный роутер.", "networks": [
+      {"ssid": "ONYX-LAB", "bssid": "02:00:00:00:00:11", "auth": "WPA2-Personal", "signal": 63}
+    ], "connections": [{"ssid": "ONYX-LAB", "bssid": "02:00:00:00:00:11"}]},
+    {"note": "Появилась ещё одна точка с тем же именем. Кто это — скан не знает.", "networks": [
+      {"ssid": "ONYX-LAB", "bssid": "02:00:00:00:00:11", "auth": "WPA2-Personal", "signal": 62},
+      {"ssid": "ONYX-LAB", "bssid": "02:00:00:00:00:22", "auth": "Open", "signal": 89}
+    ], "connections": [{"ssid": "ONYX-LAB", "bssid": "02:00:00:00:00:11"}]},
+    {"note": "В сценарии вручную выбрано подключение к нашему второму устройству. Не автоматический захват.", "networks": [
+      {"ssid": "ONYX-LAB", "bssid": "02:00:00:00:00:11", "auth": "WPA2-Personal", "signal": 62},
+      {"ssid": "ONYX-LAB", "bssid": "02:00:00:00:00:22", "auth": "Open", "signal": 88}
+    ], "connections": [{"ssid": "ONYX-LAB", "bssid": "02:00:00:00:00:22"}]},
+    {"note": "Сравнение: ещё одна WPA2-точка может быть обычной mesh/вторым диапазоном.", "networks": [
+      {"ssid": "ONYX-LAB", "bssid": "02:00:00:00:00:11", "auth": "WPA2-Personal", "signal": 63},
+      {"ssid": "ONYX-LAB", "bssid": "02:00:00:00:00:22", "auth": "Open", "signal": 88},
+      {"ssid": "ONYX-LAB", "bssid": "02:00:00:00:00:33", "auth": "WPA2-Personal", "signal": 54}
+    ], "connections": [{"ssid": "ONYX-LAB", "bssid": "02:00:00:00:00:22"}]}
+  ]
+}
